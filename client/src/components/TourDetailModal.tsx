@@ -73,7 +73,7 @@ export default function TourDetailModal({ isOpen, onClose, tour, onCotizar }: To
             {tour.duracion}
           </span>
           <span className="inline-flex items-baseline gap-1">
-            <span className="text-xs font-semibold text-[#5a7080]">Desde</span>
+            <span className="text-xs font-semibold text-[#5a7080]">Desde*</span>
             <span className="text-lg font-extrabold text-[#1A2B3C]">{tour.precio}</span>
             <span className="text-xs text-gray-400">MXN / persona</span>
           </span>

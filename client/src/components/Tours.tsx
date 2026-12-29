@@ -22,7 +22,7 @@ const tours = [
     destino: "Los Cabos",
     img: "https://images.unsplash.com/photo-1568430462989-44163eb1752f?w=600&q=85",
     duracion: "4 horas",
-    precio: "$1,600",
+    precio: "$2,080",
     desc: "Observa ballenas jorobadas en su hábitat natural en el Mar de Cortés.",
     categoria: "Aventura",
     cta: "Cotizar",
@@ -49,7 +49,7 @@ const tours = [
     destino: "Cancún",
     img: "https://images.unsplash.com/photo-1564762332974-5bf63a654c9d?w=600&q=85",
     duracion: "5 horas",
-    precio: "$2,100",
+    precio: "$2,730",
     headline: "La fiesta mexicana que no sabías que necesitabas en Cancún.",
     desc: "Barra libre de tequila y cerveza, música en vivo, trajineras y mariachi.",
     categoria: "Fiesta Mexicana",
@@ -79,21 +79,23 @@ const tours = [
     title: "Catamarán Isla Mujeres",
     destino: "Cancún",
     img: "/assets/catamaran-isla-mujeres.jpg",
-    duracion: "6 horas",
-    precio: "$2,200",
+    duracion: "7 horas",
+    precio: "$1,240",
     headline: "No sabes nadar bien y aun así quieres ver el arrecife.",
-    desc: "Chaleco, guía y snorkel incluidos. Tú solo disfruta.",
+    desc: "Snorkel, barra libre, buffet y club de playa. Niños de 6 a 11 años: $558 MXN.",
     categoria: "Aventura",
     cta: "Pregúntanos por WhatsApp",
     detalle: {
-      horario: "Salida aprox. 10:00 am (check-in 9:30 am). Regreso aprox. 4:45–5:00 pm. Duración total aprox. 6-7 horas incluyendo traslados.",
+      horario: "Salida diaria 11:20 am desde el muelle de Playa Tortugas (km 6.5, Zona Hotelera). Regreso 6:30 pm.",
       incluye: [
-        "Transporte redondo hotel–muelle–hotel con aire acondicionado",
-        "Barra libre a bordo (agua, refresco, cocteles y cerveza de barril)",
-        "Comida en restaurante frente al mar en Isla Mujeres",
-        "Equipo de snorkel",
-        "Música y animación a bordo del catamarán",
-        "Tiempo libre para explorar Isla Mujeres",
+        "Snorkel (sujeto a las condiciones del clima)",
+        "Barra libre",
+        "Comida buffet",
+        "Club de playa en Playa Norte, con regaderas y baños",
+        "Visita al centro de Isla Mujeres",
+        "Regreso con fiesta a bordo y tripulación certificada",
+        "Impuesto de muelle",
+        "Niños de 6 a 11 años: $558 MXN. De 0 a 5 años sin costo",
       ],
       queVeras: [
         "Aguas turquesas del Caribe mexicano en ruta a Isla Mujeres",
@@ -109,7 +111,7 @@ const tours = [
     destino: "Cancún",
     img: "https://images.unsplash.com/photo-1561577101-aa749bffbb70?w=600&q=85",
     duracion: "10 horas",
-    precio: "$2,900",
+    precio: "$3,770",
     headline: "Ir solo a Chichén Itzá suena más fácil de lo que es.",
     desc: "Te contamos qué nadie te dice antes de reservar.",
     categoria: "Cultura",
@@ -138,7 +140,7 @@ const tours = [
     destino: "Riviera Maya",
     img: "https://images.unsplash.com/photo-1766776341444-f8f5c95693cc?w=600&q=85",
     duracion: "1 día",
-    precio: "$2,800",
+    precio: "$3,640",
     headline: "Un parque, un día, cero pendientes.",
     desc: "Buffet, snorkel y transporte ya incluidos. Solo trae ganas de disfrutar.",
     categoria: "Naturaleza",
@@ -168,7 +170,7 @@ const tours = [
     destino: "Riviera Maya",
     img: "https://images.unsplash.com/photo-1615695478392-af177ac550b9?w=600&q=85",
     duracion: "6 horas",
-    precio: "$2,300",
+    precio: "$2,990",
     headline: "El agua más clara que vas a ver en tu vida está a 90 minutos de tu hotel.",
     desc: "Snorkel ilimitado, tobogán y tirolesas incluidos.",
     categoria: "Naturaleza",
@@ -196,7 +198,7 @@ const tours = [
     destino: "Riviera Maya",
     img: "https://images.unsplash.com/photo-1648853070657-6d58398bee93?w=600&q=85",
     duracion: "5 horas",
-    precio: "$2,500",
+    precio: "$3,250",
     headline: "Para los que quieren adrenalina sin organizar nada.",
     desc: "Te armamos el combo perfecto según tu grupo: tirolesas, vehículo anfibio y cuevas.",
     categoria: "Aventura",
@@ -222,7 +224,7 @@ const tours = [
     destino: "Puerto Vallarta",
     img: "https://images.unsplash.com/photo-1707066991531-604564b0c558?w=600&q=85",
     duracion: "4 horas",
-    precio: "$1,800",
+    precio: "$2,340",
     headline: "La playa que solo se ve desde adentro de una cueva. Literal.",
     desc: "Cupo limitado por día. Snorkel incluido en la playa escondida.",
     categoria: "Naturaleza",
@@ -250,7 +252,7 @@ const tours = [
     destino: "Puerto Vallarta",
     img: "https://images.unsplash.com/photo-1639244132045-94c307ff4bfc?w=600&q=85",
     duracion: "4 horas",
-    precio: "$2,400",
+    precio: "$3,120",
     headline: "La cena que van a recordar más que el hotel.",
     desc: "Ideal para aniversarios y lunas de miel. Cupo limitado, reserva con anticipación.",
     categoria: "Romance",
@@ -277,7 +279,7 @@ const tours = [
     destino: "Puerto Vallarta",
     img: "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=600&q=85",
     duracion: "3 horas",
-    precio: "$1,700",
+    precio: "$2,210",
     desc: "Descubre los mejores sabores de la cocina jalisciense junto al mar.",
     categoria: "Gastronomía",
     cta: "Cotizar",
@@ -301,7 +303,7 @@ const tours = [
     destino: "Los Cabos",
     img: "https://images.unsplash.com/photo-1580846629083-02669741360a?w=600&q=85",
     duracion: "3 horas",
-    precio: "$950",
+    precio: "$1,235",
     headline: "La foto que todos hacen en Cabo, sin perder medio día organizándola.",
     desc: "Salidas todos los días, tour corto en lancha.",
     categoria: "Naturaleza",
@@ -326,7 +328,7 @@ const tours = [
     destino: "Los Cabos",
     img: "https://images.unsplash.com/photo-1747485009413-0b58e646367c?w=600&q=85",
     duracion: "3 horas",
-    precio: "$1,950",
+    precio: "$2,535",
     headline: "Para el que no quiere solo playa en Cabo.",
     desc: "Equipo y guía incluidos. Recorrido por dunas al atardecer.",
     categoria: "Aventura",
@@ -500,7 +502,7 @@ export default function Tours() {
                       <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
                       {tour.duracion}
                     </span>
-                    <span className="block text-xs font-semibold text-[#5a7080]">Desde</span>
+                    <span className="block text-xs font-semibold text-[#5a7080]">Desde*</span>
                     <div className="flex flex-wrap items-baseline gap-1">
                       <span className="text-lg font-extrabold text-[#1A2B3C]">{tour.precio}</span>
                       <span className="text-xs text-gray-400">MXN / Por persona</span>
@@ -532,7 +534,7 @@ export default function Tours() {
 
         {/* Bottom note */}
         <p className={`text-center text-sm text-[#5a7080] mt-8 fade-in ${visible ? "visible" : ""}`} style={{ transitionDelay: "400ms" }}>
-          Precios de referencia por persona. Sujetos a disponibilidad y confirmación con el proveedor.
+          *Precio desde, sujeto a fechas y disponibilidad. Escríbenos para consultar vigencia y condiciones.
         </p>
       </div>
 

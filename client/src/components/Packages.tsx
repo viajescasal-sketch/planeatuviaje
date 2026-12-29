@@ -38,13 +38,13 @@ const packages: Array<{
     origen: "Vuelo no incluido",
     tagline: "El viaje duplica la diversión",
     img: "/assets/oaxaca.webp",
-    precio: "$7,399",
+    precio: "$9,619",
     precioNota: "/ Por 2 personas",
     nota: "El precio no incluye vuelos ni traslados.",
     duracion: "3 noches · 4 días",
     personas: "2 personas",
     hotel: "Casa Bonita Hotel & Luxury Residence",
-    ventana: "📅 Viaja: del 23 al 26 de noviembre de 2026",
+    ventana: "📅 Fechas flexibles · Tarifa final según fechas y disponibilidad",
     beneficios: [
       "Hospedaje en Casa Bonita Hotel & Luxury Residence",
       "Desayuno continental",
@@ -60,7 +60,7 @@ const packages: Array<{
     origen: "Desde CDMX",
     tagline: "Familiar · El Caribe Mexicano",
     img: "/assets/cancun.webp",
-    precio: "$12,099",
+    precio: "$14,519",
     nota: "Precio de referencia: la tarifa final depende de las fechas y la disponibilidad.",
     duracion: "5 noches · 6 días",
     personas: "2 personas",
@@ -403,7 +403,7 @@ export default function Packages() {
 
                 {/* Price */}
                 <div className="mb-5 pb-4 border-b border-gray-100">
-                  <span className="mb-1 block text-xs font-semibold text-[#5a7080]">Desde</span>
+                  <span className="mb-1 block text-xs font-semibold text-[#5a7080]">Desde*</span>
                   <div className="flex flex-wrap items-baseline gap-2">
                     <span className="text-2xl font-extrabold text-[#1A2B3C]">{pkg.precio} <small className="text-xs font-bold">MXN</small></span>
                     {pkg.precioOld && (
@@ -432,7 +432,7 @@ export default function Packages() {
 
         {/* Bottom note */}
         <p className={`text-center text-sm text-[#5a7080] mt-8 fade-in ${visible ? "visible" : ""}`} style={{ transitionDelay: "400ms" }}>
-          Todos los precios son por persona, con base en tarifas de referencia consultadas en Booking, Bestday, PriceTravel y Expedia. Sujetos a disponibilidad — confirmamos la tarifa final contigo antes de reservar. Cotización sin costo y sin compromiso.
+          *Precios desde, por persona salvo que se indique otra cosa, sujetos a fechas y disponibilidad. Escríbenos para consultar vigencia y condiciones. Cotización sin costo y sin compromiso.
         </p>
       </div>
 
