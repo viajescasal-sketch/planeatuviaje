@@ -136,28 +136,28 @@ export const SERVICES = [
 /* -------------------------------------------------------------------------- */
 
 export const PACKAGES_SUMMARY = [
-  { destino: "Cancún", nombre: "Cancún familiar desde CDMX", hotel: "Grand Oasis Cancún", duracion: "5 noches · 6 días", desde: "$12,099 MXN por persona" },
+  { destino: "Cancún", nombre: "Cancún familiar desde CDMX", hotel: "Grand Oasis Cancún", duracion: "5 noches · 6 días", desde: "$14,519 MXN por persona" },
   { destino: "Cancún", nombre: "Cancún solo adultos desde Monterrey", hotel: "Excellence Playa Mujeres", duracion: "4 noches · 5 días", desde: "$20,202 MXN por persona" },
   { destino: "Riviera Maya", nombre: "Riviera Maya frente a los parques Xcaret desde CDMX", hotel: "Occidental at Xcaret Destination", duracion: "4 noches · 5 días", desde: "$10,212 MXN por persona" },
   { destino: "Puerto Vallarta", nombre: "Escapada a Puerto Vallarta desde Guadalajara", hotel: "Hard Rock Hotel Vallarta", duracion: "2 noches · 3 días", desde: "$13,098 MXN por persona" },
   { destino: "Los Cabos", nombre: "Los Cabos premium desde CDMX", hotel: "Grand Velas Los Cabos o equivalente", duracion: "4 noches · 5 días", desde: "$31,635 MXN por persona" },
   { destino: "Los Cabos", nombre: "Los Cabos bleisure desde Monterrey", hotel: "Hyatt Ziva Los Cabos", duracion: "4 noches · 5 días", desde: "$16,650 MXN por persona" },
-  { destino: "Oaxaca", nombre: "Oaxaca 2x1", hotel: "Casa Bonita Hotel & Luxury Residence", duracion: "3 noches · 4 días", desde: "$7,399 MXN por 2 personas" },
+  { destino: "Oaxaca", nombre: "Oaxaca 2x1", hotel: "Casa Bonita Hotel & Luxury Residence", duracion: "3 noches · 4 días", desde: "$9,619 MXN por 2 personas" },
 ];
 
 export const TOURS_SUMMARY = [
-  { destino: "Cancún", nombre: "Xoximilco", duracion: "5 horas", desde: "$2,100 MXN" },
-  { destino: "Cancún", nombre: "Catamarán a Isla Mujeres", duracion: "6 horas", desde: "$2,200 MXN" },
-  { destino: "Cancún", nombre: "Chichén Itzá Deluxe", duracion: "10 horas", desde: "$2,900 MXN" },
-  { destino: "Riviera Maya", nombre: "Xcaret Plus", duracion: "1 día", desde: "$2,800 MXN" },
-  { destino: "Riviera Maya", nombre: "Xel-Há Todo Incluido", duracion: "6 horas", desde: "$2,300 MXN" },
-  { destino: "Riviera Maya", nombre: "Xplor", duracion: "5 horas", desde: "$2,500 MXN" },
-  { destino: "Puerto Vallarta", nombre: "Islas Marietas", duracion: "4 horas", desde: "$1,800 MXN" },
-  { destino: "Puerto Vallarta", nombre: "Rhythms of the Night", duracion: "4 horas", desde: "$2,400 MXN" },
-  { destino: "Puerto Vallarta", nombre: "Tour gastronómico por el Malecón", duracion: "3 horas", desde: "$1,700 MXN" },
-  { destino: "Los Cabos", nombre: "Avistamiento de ballenas", duracion: "4 horas", desde: "$1,600 MXN" },
-  { destino: "Los Cabos", nombre: "El Arco + Playa del Amor", duracion: "3 horas", desde: "$950 MXN" },
-  { destino: "Los Cabos", nombre: "ATV en el desierto", duracion: "3 horas", desde: "$1,950 MXN" },
+  { destino: "Cancún", nombre: "Xoximilco", duracion: "5 horas", desde: "$2,730 MXN" },
+  { destino: "Cancún", nombre: "Catamarán a Isla Mujeres", duracion: "7 horas", desde: "$1,240 MXN" },
+  { destino: "Cancún", nombre: "Chichén Itzá Deluxe", duracion: "10 horas", desde: "$3,770 MXN" },
+  { destino: "Riviera Maya", nombre: "Xcaret Plus", duracion: "1 día", desde: "$3,640 MXN" },
+  { destino: "Riviera Maya", nombre: "Xel-Há Todo Incluido", duracion: "6 horas", desde: "$2,990 MXN" },
+  { destino: "Riviera Maya", nombre: "Xplor", duracion: "5 horas", desde: "$3,250 MXN" },
+  { destino: "Puerto Vallarta", nombre: "Islas Marietas", duracion: "4 horas", desde: "$2,340 MXN" },
+  { destino: "Puerto Vallarta", nombre: "Rhythms of the Night", duracion: "4 horas", desde: "$3,120 MXN" },
+  { destino: "Puerto Vallarta", nombre: "Tour gastronómico por el Malecón", duracion: "3 horas", desde: "$2,210 MXN" },
+  { destino: "Los Cabos", nombre: "Avistamiento de ballenas", duracion: "4 horas", desde: "$2,080 MXN" },
+  { destino: "Los Cabos", nombre: "El Arco + Playa del Amor", duracion: "3 horas", desde: "$1,235 MXN" },
+  { destino: "Los Cabos", nombre: "ATV en el desierto", duracion: "3 horas", desde: "$2,535 MXN" },
 ];
 
 /* -------------------------------------------------------------------------- */
